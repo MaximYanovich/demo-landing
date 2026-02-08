@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NorthWeb — Лендинги, которые продают</title>
+  <meta name="description" content="Демо-лендинг: современная адаптивная верстка. HTML/CSS/JS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="NorthWeb">
+        <span class="brand__mark">NW</span>
+        <span class="brand__name">NorthWeb</span>
+      </a>
+
+      <nav class="menu" aria-label="Навигация">
+        <a href="#benefits">Преимущества</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#pricing">Пакеты</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a class="btn btn--ghost" href="#contact">Оставить заявку</a>
+    </div>
+
+    <div class="container hero">
+      <div class="hero__left">
+        <div class="badge">Демо • HTML/CSS • Адаптив</div>
+        <h1>Сайты, которые <span class="accent">выглядят</span> дорого и <span class="accent">продают</span></h1>
+        <p>
+          Быстро собираю лендинги под ваш продукт: структура, акценты, адаптив и чистая верстка.
+          Подходит для экспертов, услуг и малого бизнеса.
+        </p>
+
+        <div class="cta">
+          <a class="btn" href="#pricing">Смотреть пакеты</a>
+          <a class="btn btn--ghost" href="#contact">Быстрый расчет</a>
+        </div>
+
+        <div class="chips" aria-label="Технологии и фишки">
+          <span>Mobile-first</span>
+          <span>Семантика</span>
+          <span>Быстрая загрузка</span>
+          <span>Чистый UI</span>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="card">
+          <div class="card__title">Быстрый аудит</div>
+          <div class="card__subtitle">Что улучшить на сайте, чтобы увеличить заявки</div>
+
+          <div class="kpis">
+            <div class="kpi"><b>+20%</b><span>конверсия</span></div>
+            <div class="kpi"><b>1–3</b><span>дня</span></div>
+            <div class="kpi"><b>0</b><span>лишнего кода</span></div>
+          </div>
+
+          <button class="btn btn--small" id="openModal" type="button">Запросить аудит</button>
+          <p class="fine">Демо: кнопка открывает модальное окно, без отправки данных.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="benefits">
+      <div class="container">
+        <h2>Почему это работает</h2>
+        <div class="grid3">
+          <article class="tile">
+            <div class="ico">⚡</div>
+            <h3>Быстро</h3>
+            <p>Собираю структуру и верстаю без лишних “наворотов”, чтобы вы быстрее запустились.</p>
+          </article>
+          <article class="tile">
+            <div class="ico">📱</div>
+            <h3>Адаптив</h3>
+            <p>Сайт одинаково аккуратно выглядит на телефоне, планшете и десктопе.</p>
+          </article>
+          <article class="tile">
+            <div class="ico">🧩</div>
+            <h3>Понятно</h3>
+            <p>Чёткие блоки, правильные отступы и читаемая типографика — как у брендов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="cases">
+      <div class="container">
+        <div class="row">
+          <h2>Примеры блоков</h2>
+          <span class="muted">Демо-страница: можно использовать как основу под реальный проект</span>
+        </div>
+
+        <div class="grid2">
+          <article class="case">
+            <div class="case__top">
+              <h3>Лендинг для сервиса доставки</h3>
+              <span class="tag">UI</span>
+            </div>
+            <p class="muted">Первый экран, преимущества, карточки меню, CTA и форма заявки.</p>
+            <div class="case__bottom">
+              <span>HTML/CSS</span><span>Адаптив</span><span>Сетка</span>
+            </div>
+          </article>
+
+          <article class="case">
+            <div class="case__top">
+              <h3>Лендинг для эксперта</h3>
+              <span class="tag tag--alt">Brand</span>
+            </div>
+            <p class="muted">Оффер, услуги, результаты, отзывы, цены и быстрый контакт.</p>
+            <div class="case__bottom">
+              <span>Структура</span><span>Акценты</span><span>CTA</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <h2>Пакеты</h2>
+        <div class="grid3">
+          <article class="price">
+            <h3>Старт</h3>
+            <div class="price__num">1 экран</div>
+            <ul>
+              <li>оформление оффера</li>
+              <li>адаптив</li>
+              <li>кнопка/CTA</li>
+            </ul>
+            <a class="btn btn--ghost" href="#contact">Запросить</a>
+          </article>
+
+          <article class="price price--hot">
+            <div class="pill">Популярно</div>
+            <h3>Лендинг</h3>
+            <div class="price__num">5–8 блоков</div>
+            <ul>
+              <li>структура + верстка</li>
+              <li>адаптив под устройства</li>
+              <li>форма (подключение по запросу)</li>
+            </ul>
+            <a class="btn" href="#contact">Запросить</a>
+          </article>
+
+          <article class="price">
+            <h3>Под ключ</h3>
+            <div class="price__num">до 12 блоков</div>
+            <ul>
+              <li>дизайн-правки</li>
+              <li>анимации/микроэффекты</li>
+              <li>помощь с публикацией</li>
+            </ul>
+            <a class="btn btn--ghost" href="#contact">Запросить</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="faq">
+      <div class="container">
+        <h2>FAQ</h2>
+        <div class="faq">
+          <details open>
+            <summary>Сколько времени занимает лендинг?</summary>
+            <p class="muted">Обычно 1–3 дня, если есть контент и референсы. По сложным проектам — обсудим.</p>
+          </details>
+          <details>
+            <summary>Можно ли на Tilda?</summary>
+            <p class="muted">Да. Для Tilda делаю сборку на стандартных блоках и Zero Block, плюс адаптив.</p>
+          </details>
+          <details>
+            <summary>Форма будет отправлять заявки?</summary>
+            <p class="muted">В демо — нет. В реальном проекте подключаю отправку на почту/Telegram/CRM.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="contact">
+      <div class="container contact">
+        <h2>Оставить заявку</h2>
+        <p class="muted">Демо-форма: отправка отключена. Кнопка покажет сообщение.</p>
+
+        <form class="form" id="leadForm">
+          <input type="text" placeholder="Имя" required>
+          <input type="text" placeholder="Что нужно сделать?" required>
+          <button class="btn" type="submit">Отправить</button>
+        </form>
+
+        <small class="muted">Можно заменить на ваши контакты/телеграм/почту.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot">
+      <span>© 2026 NorthWeb • demo</span>
+      <a class="muted" href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" id="closeModal" type="button" aria-label="Закрыть">×</button>
+      <h3 id="modalTitle">Запрос аудита (демо)</h3>
+      <p class="muted">В реальном проекте здесь будет форма/контакты. Сейчас — демо.</p>
+      <button class="btn" id="okModal" type="button">Понятно</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
